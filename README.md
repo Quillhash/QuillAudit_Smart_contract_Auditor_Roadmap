@@ -59,6 +59,7 @@ If you find anything missing or want to update existing resources, you can creat
     - [Risks of Upgradeable Contracts - Smartcontract Programmer](https://www.youtube.com/watch?v=XmxfB5JOt1Q)
     - [Different Proxy Patterns - EIPs 897, 1822, 1967, 1538, 2535](https://ethereum-blockchain-developer.com/110-upgrade-smart-contracts/00-project/)
     - [Openzeppelin Proxy docs](https://docs.openzeppelin.com/contracts/4.x/api/proxy)
+    - [Solidity Upgrade Approval Checklist](https://neatkitlab.com/upgrade-review) — Free worksheet and worked example for recording release evidence, open items, owners, and the approval decision.
     
 
 ### 5. Solidity Security Standard & Best Practice:
