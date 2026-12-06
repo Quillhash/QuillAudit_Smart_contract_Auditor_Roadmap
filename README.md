@@ -123,6 +123,7 @@ If you find anything missing or want to update existing resources, you can creat
     - [Foundry FUZZ](https://book.getfoundry.sh/forge/fuzz-testing)
     - [Manticore](https://github.com/trailofbits/manticore)
     - [Surya](https://github.com/ConsenSys/surya)
+    - [Agent Primitives (ap)](https://github.com/xgbtxy/ap)
 - **VS Code Extensions**
     - [Solidity Visual Developer](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-visual-auditor)
     - [Solidity Metrics](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-metrics)
