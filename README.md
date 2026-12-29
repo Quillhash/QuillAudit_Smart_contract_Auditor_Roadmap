@@ -162,6 +162,7 @@ If you find anything missing or want to update existing resources, you can creat
     - [Openzeppelin](https://blog.openzeppelin.com/security-audits/)
     - [Chainsecurity](https://chainsecurity.com/audits/)
     - [Ackee Audit Reports](https://ackeeblockchain.com/blog/)
+    - [Hackerbane Audit Reports](https://hackerbane.com/reports)
     - **[Complete List of Audit Reports](https://github.com/0xNazgul/Blockchain-Security-Audit-List)**
 
 ### 11. Keep Yourself Updated:
